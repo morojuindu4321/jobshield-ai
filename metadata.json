@@ -1,0 +1,6 @@
+{
+  "name": "JobShield AI",
+  "description": "An AI-powered cybersecurity platform detecting fake job postings, scam recruitment patterns, payment scams, and fraudulent internships instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
